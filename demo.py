@@ -1,4 +1,5 @@
 import sqlite3
+import math
 
 # Connect to database
 conn = sqlite3.connect("company.db")
